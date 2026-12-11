@@ -1,7 +1,7 @@
 
 # Bonjour, je suis Robinson ABALLO
 
-### Électronique | Systèmes embarqués | IoT | Robotique
+### Électronique | Systèmes embarqués 
 
 Diplômé d'une Licence professionnelle en Génie électrique et informatique de l'INSTI-Lokossa (Bénin), je m'intéresse particulièrement à la conception électronique, aux systèmes embarqués et au développement de solutions connectées.
 
@@ -24,12 +24,6 @@ Je souhaite contribuer au développement de technologies adaptées aux besoins r
 - **Microcontrôleurs :** ESP32, ATmega
 - **IoT :** LoRaWAN, The Things Network (TTN)
 - **Prototypage :** impression 3D, fabrication de PCB
-
-## Domaines d'apprentissage
-
-- Robotique mobile et systèmes autonomes
-- Développement logiciel embarqué
-- Intelligence artificielle appliquée aux systèmes intelligents
 
 ## Formation
 
